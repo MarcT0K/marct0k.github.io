@@ -1,6 +1,6 @@
 ---
 title: "First PhDversary: A honest look back at my discovery of the academic world"
-date: 2026-12-11T16:26:00+01:00
+date: 2026-12-11T16:06:00+01:00
 tags: ["Academic Life"]
 summary: "One year after my PhD defense, it is time to recap the positive and negative things I took away from my PhD."
 description: "One year after my PhD defense, it is time to recap the positive and negative things I took away from my PhD."
