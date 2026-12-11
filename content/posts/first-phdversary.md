@@ -52,7 +52,7 @@ The following paragraph will try to explain these reasons.
 
 The known goal of a PhD (and any research work) is to produce new knowledge.
 On the way to this new knowledge, a researcher has to learn about everything that was already done.
-You need to ingest a lot of new and fascinating information.
+You need to **ingest a lot of new and fascinating information**.
 
 On my side, I managed to transition from a data mining background to a cryptography PhD.
 Before the PhD, I had never had a cryptography course in my life.
@@ -70,9 +70,40 @@ You should also count the academic tools you obtained to build future scientific
 
 ## Demanding intellectual work
 
+To gain and build new knowledge, you will have to spend **days and weeks thinking about complex problems**.
+It can sometimes drain also your energy, but it is a super fun work.
+This high intellectual demand might be a quite unique property of academia.
+
+When I chat with high-school and university friends, most of them tell me they do a stupid job intellectually.
+They can have an MSc degree and work on social prestigious jobs, they feel like they are getting dumber.
+While their job was at first challenging, it can become repetitive.
+Challenges occur, but they are more on the human or organizational level than on the intellectual level.
+
+On this regard, my PhD has always been a demanding job intellectually.
+I have never feel bored, because there are always problems waiting to be solved.
+The biggest challenge is to have the right mindset to find and solve new problems.
+
 ## Travelling Europe
 
+As an academic (especially a PhD), you are meant to **travel to present your work**.
+When I began my PhD, I did not expect so much travelling, but it became a happy discovery.
+I went to Italy, the UK, Germany, Estonia, and Denmark.
+Even within France, I discovered many cities I had never visited: Brest, Toulouse, Besançon, and Lyon.
+
+Travelling should not the reason why you do a PhD.
+However, it is an enjoyable part of the job.
+The conferences themselves can be quite boring, but it gives you the occasion to discover new people and places.
+
 ## Social Prestige
+
+I am not a big fan of titles; I kinda hate anyone using their title to give credibility to their argument.
+However, the PhD title comes with a prestige that make you instantly serious.
+Since I got my PhD, I saw that my contacts with journalists or policymakers are different.
+They can pay more attention to my points or concerns.
+
+I don't celebrate the fact that being heard is easier with diploma.
+It is not what I wish to our societies.
+Nevertheless, this opens me more doors, which simplifies my own battles.
 
 # The Negative
 
