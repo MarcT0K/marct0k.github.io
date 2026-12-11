@@ -105,7 +105,7 @@ Nevertheless, this opens more doors for me, which simplifies my own battles.
 Looking back at these positive takeaways, I do not regret having done a PhD.
 I have acquired and produced new knowledge. I signed up for it, and I got it.
 However, academic life also comes with its toxic traits.
-They turn the PhD into a morally challenging experience... and they still make me wonder whether I should leave academia.
+They turn the PhD into a mentally challenging experience... and they still make me wonder whether I should leave academia.
 
 ## Publish or Perish
 
