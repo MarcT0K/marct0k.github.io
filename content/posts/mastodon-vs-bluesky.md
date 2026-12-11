@@ -9,7 +9,7 @@ cover:
   alt: ""
   caption:
   relative: false
-showtoc: false
+showtoc: true
 draft: false
 ---
 
@@ -17,13 +17,13 @@ With the repeated crazy statements from Musk, many people want to leave Twitter/
 
 I must admit that I am quite uncomfortable with the current debate. On the one hand, we have OSS engineers advocating for Mastodon while ignoring all its issues making it unsuitable for a broad audience. On the other hand, we have mainstream media praising Bluesky as the perfect alternative to Twitter/X, while not questioning whether it could become toxic like Twitter/X.
 
-My point is simple: **none of them are the future of healthy social media** (*yet*). On the one hand, Mastodon offers a real decentralization, but requires clear improvements to attract a broad audience. On the other hand, Bluesky is able to attract a broad audience but its organization does not guarantee a **healthy** social media.
+My point is simple: **none of them are the future of healthy social media** (_yet_). On the one hand, Mastodon offers a real decentralization, but requires clear improvements to attract a broad audience. On the other hand, Bluesky is able to attract a broad audience but its organization does not guarantee a **healthy** social media.
 
 Recently, I've often been asked my POV on this debate. It is always hard to answer with structured and clear arguments. This post is then my answer to this tricky question. More than just answering it, I also highlight what is needed to build a healthy Social Web.
 
 # 1. Mastodon has issues, I know
 
-To start this discussion, a criticism of Mastodon is a nice starting point. I am some sort of Mastodon enthusiast, but I am aware of its *current* flaws. 
+To start this discussion, a criticism of Mastodon is a nice starting point. I am some sort of Mastodon enthusiast, but I am aware of its _current_ flaws.
 
 ## Onbooardbing issues
 
@@ -39,15 +39,13 @@ As a "cryptographer", I am quite inspired by Signal success: while cryptography 
 
 This accessibility point leads me to a key element: Mastodon (and the rest of ActivityPub-based social media) is still under development. The community is also figuring out content moderation and many other things. A lot of amazing efforts are being pushed by organizations such as the [Social Web Foundation](https://socialwebfoundation.org/) or [IFTAS](https://about.iftas.org/).
 
-We should promote what the Social Web could become, not what it currently is. It is flawed and it is all fine. Considering the negligible resources invested into ActivityPub-based social media, I am already amazed of the quality. This should be a selling point for public funders: **look what these engineers are capable of with no money, imagine what they could do with even a small investment!** 
-
+We should promote what the Social Web could become, not what it currently is. It is flawed and it is all fine. Considering the negligible resources invested into ActivityPub-based social media, I am already amazed of the quality. This should be a selling point for public funders: **look what these engineers are capable of with no money, imagine what they could do with even a small investment!**
 
 ## My biggest fear: a premature migration
 
 All these problems in the Fediverse created a concern within me: a premature migration. I believe the Fediverse (i.e., the ActivityPub-based social media) is a great framework for the future of social media. However, it is not ready to greet billions of Internet users. If a migration to the Fediverse happens too early, this place will explode and this ideal will have no second chance.
 
 My dream would be to call for a migration when the Fediverse is ready. Such perspectives should help building the Fediverse with a clear goal. It should also force developers/administrators/users to **see the current problems** as a roadmap instead of a shame.
-
 
 # 2. But Bluesky isn't a real solution either
 
@@ -63,30 +61,27 @@ What is missing then? **An open governence**. I am not satisfied by the semi-cen
 
 ## What about the "Nazi problem"?
 
-To judge the governance of a decentralized system, the "Nazi problem" is a great use case. The "Nazi problem" could be formulated as follows: you live in a peacefully digital place with like-minded people, and suddenly, a Nazi arrives. What happens? Do you ban the Nazi? Do you isolate them? Do you let them talk? 
+To judge the governance of a decentralized system, the "Nazi problem" is a great use case. The "Nazi problem" could be formulated as follows: you live in a peacefully digital place with like-minded people, and suddenly, a Nazi arrives. What happens? Do you ban the Nazi? Do you isolate them? Do you let them talk?
 
 The Fediverse has some clear and decentralized answers (e.g., the isolation of far-right servers such as Gab). I really wonder how it would happen in Bluesky: how do they handle harmful content? Considering the semi-centralized architecture of Bluesky, I feel like they have to handle (at least partially) the moderation centrally. For example, they need to remove illegal content such as CSAM.
 
-This semi-centralized governance creates an uncertainty: who decides what is illegal? What if the governance in 5 years decides that it is unacceptable to talk about politics? I am not a Bluesky expert, but I am sure that they provide some safeguards. However, their semi-centralized architecture must enable some centralized censorship if needed. The sole existence of such things is toxic for social media used all across the globe. 
+This semi-centralized governance creates an uncertainty: who decides what is illegal? What if the governance in 5 years decides that it is unacceptable to talk about politics? I am not a Bluesky expert, but I am sure that they provide some safeguards. However, their semi-centralized architecture must enable some centralized censorship if needed. The sole existence of such things is toxic for social media used all across the globe.
 
 Like what we have seen in Big Tech social media, they could impose US social norms. I ask for a social media where every one can have a digital space respecting its personal values. This is the main selling point of Mastodon: each server has its own culture, rules, and moderation policies. There is no standard imposed to the whole world.
 
 ## A problematic absence of business model
 
-
 All this Bluesky phenomenon looks like a "decentralization" washing to me: it sounds nice, even if they do not really do it. I believe the founders have good intentions, but they are supported by venture capitalists whose **intentions are clear: profits**. Bluesky could be a novel manner to make surveillance capitalism acceptable. As long as they do not find a healthy business model, I will not believe that they can be the future of **healthy** social media.
 
 They have no real source of income. One day or another, the VCs will force the profitable changes. The fact that Bluesky is not fully decentralized looks like a way to keep control on the network… and to make profit from it.
 
-
 # 3. Social media is MUCH MORE than microblogging
-
 
 Now, I can tell you the most important of my message: **the debate Mastodon vs. Bluesky does not matter**. Microblogging is only a small part of social media (https://sproutsocial.com/insights/new-social-media-demographics/). I know that many people hate Musk (as I do), but Twitter/X should not be our only priority.
 
 Instagram, YouTube and TikTok are more popular, and have massive impact on their mental health. We need to look beyond this worthless Mastodon/Bluesky debate. In this context, the Fediverse has a clear head start compared to Bluesky. Indeed, the Fediverse is also Peertube (alternative to Youtube), PixelFed (alternative to Instagram), Lemmy (alternative to Reddit), Loops (alternative to TikTok), etc.
 
-Even if Musk is crazy, mainstream social media were problematic even before him. Surveillance capitalism is poisoning our digital world and our real lives. We must reinvent the Social Web and Mastodon/Bluesky could at best be a small part of it.  
+Even if Musk is crazy, mainstream social media were problematic even before him. Surveillance capitalism is poisoning our digital world and our real lives. We must reinvent the Social Web and Mastodon/Bluesky could at best be a small part of it.
 
 # 4. The path to a healthy social web
 
@@ -96,7 +91,7 @@ Until now, my post could have been quite depressing. However, I want to end on a
 
 As mentioned for Bluesky, an open and decentralized governance is absolutely necessary. The Internet is more than a tool; it is a digital world we live in. Thus, I want more than just "regulating" the Internet, I want the people to "govern" the Internet. Citizens and politicians should reconsider their relationship to the digital world. It deserves more democracy. We are much more than users: we are Internet citizens.
 
-Each Internet citizen has its own culture and values. The Social Web should enable all values and cultures to exist. Up until now, mainstream social media has also been a soft-power tool that pushed US social norms. Decentralization is the occasion to give a real digital home to all Internet citizens. 
+Each Internet citizen has its own culture and values. The Social Web should enable all values and cultures to exist. Up until now, mainstream social media has also been a soft-power tool that pushed US social norms. Decentralization is the occasion to give a real digital home to all Internet citizens.
 
 ## Be realistic in our expectations
 
@@ -110,4 +105,4 @@ While I am vocal against surveillance capitalism, **we have to propose a viable 
 
 Thus, I have a suggestion: **public subventions**. Thanks to the subvention model, the social web could be for free or cheap AND not rely on surveillance capitalism. I would take inspiration from the French newspapers: each newspaper receives a state subvention proportional to its number of readers. We could do the same for decentralized social media: each server would receive a subvention based on its number of users. This subvention is not meant to cover all operational costs. Each French newspaper has to complement its revenues with ads, subscriptions, or anything else. Servers in the Social Web could do the same. This business model would inject money into alternative social media and structure the public investment in our digital space.
 
-However, this model is more suitable with the Fediverse than with Bluesky. The semi-centralization of Bluesky would complicate public subventions because many countries would be reluctant to fund a US-based company. The real decentralization of Mastodon/Fediverse allows countries to only local servers. Thanks to the ActivityPub protocol, all servers would still be interconnected, we would have a global social media, but each country would can fund and regulate their share of the digital world. 
+However, this model is more suitable with the Fediverse than with Bluesky. The semi-centralization of Bluesky would complicate public subventions because many countries would be reluctant to fund a US-based company. The real decentralization of Mastodon/Fediverse allows countries to only local servers. Thanks to the ActivityPub protocol, all servers would still be interconnected, we would have a global social media, but each country would can fund and regulate their share of the digital world.
