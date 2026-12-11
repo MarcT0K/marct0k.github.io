@@ -59,11 +59,6 @@ Before the PhD, I had never had a cryptography course in my life.
 I am now in capacity to teach cryptography.
 This simple thought makes me really proud of my PhD, independently of any publication.
 
-While I produced a bit of new knowledge, I gained a lot of new ones.
-Many people essentially look at the success of a PhD based on the amount of new knowledge produced.
-You should also look at what you learned on the way.
-Exploring new scientific fields take time and can reduce your scientific output, but it makes you a better researcher.
-
 As academia has become so competitive, we often forget that a PhD is a training program, not an academic race.
 You should judge the value on your own PhD, not only on the contribution you did.
 You should also count the academic tools you obtained to build future scientific contributions.
@@ -107,18 +102,53 @@ Nevertheless, this opens me more doors, which simplifies my own battles.
 
 # The Negative
 
+Looking back at these positive takeaways, I do not regret having done a PhD.
+I have acquired and produced new knowledge, I signed for it and I got it.
+However, the academic life also comes with its toxic traits.
+They turn the PhD into a morally challenging experience... and they still make me wonder whether I should leave academia.
+
 ## Publish or Perish
 
-Publication metrics
+This is an _evident_ negative point that I won't develop too much.
+Sooooo many academics wrote and are still writing about it.
+Academia implicitly pushes everyone to publish as much as possible.
 
-## Unactionable feedback
+Everyone hates the publication metrics (e.g., citations), but very few people dare to ignore them.
+I have seen two types of people ignoring metrics: (1) people who want to quit academia, and (2) people who have a permanent position in academia.
+If you expect to land a permanent position, it is really hard to act as if they do not matter.
+
+I am playing this stupid rat race myself with 15 papers by the end of my PhD.
+To achieve such an output, I sometimes used an optimization mindset.
+You can (consciously or not) pick research topics based on hype or risk.
+For example, at the end of my PhD, I had to secure a couple of published papers, so I picked "safe" paper ideas.
+
+## Reviewer expectations
+
+Following the publication pressure, there is the vague expectations for reviewers.
+As an MSc student, you now exactly what you need to pass an exam: answer the questions correctly.
+To get your diploma, you need to pass a certain number of exams.
+As a PhD student in computer science, you know that you need to have roughly 4 published papers.
+However, you have no clue what you need to get a paper published.
+
+This must have been the most frustrating part of the PhD: dealing with the reviewers.
+When I started, I had a simple mindset: read existing papers in top conference, do better than them, you get published.
+This failed miserably, for one reason given by a supervisor of mine: the reviewer may have rejected the published paper.
+
+As a PhD student, you receive reviews that always ask for more: proofs, explanations, results, whatever.
+However, you never manage to understand what would be enough for a reviewer: when is a paper good enough.
+Sometimes, you get lucky and you finally pass the implicit threshold.
+
+For any PhD student lost in front of negative reviews, I would like to tell you one thing that helped me: the reviewer writes down reasons to reject you, but they may hate your paper for another reason.
+Sometimes, you need to read between the lines to understand why they reject.
+For example, for a paper of mine, most reviewers disliked an assumption, but that was not a good ground for rejection.
+Once I understood the problem, I rewrote the paper on this basis, and it got instantly and unanimously accepted (after 4 or 5 rejections in different venues).
 
 ## Ivory tower
 
-# Recommendation for a prospective PhD
+Finally, I would like to highlight a point that you may find in some posts I wrote years ago: most research has zero societal impact.
+This holds for most research on "privacy-preserving technologies"; their design made them impractical for any real-world use case.
+People like Phil Rogaway (https://www.cs.ucdavis.edu/~rogaway/papers/moral.html) or Seny Kamara (https://www.youtube.com/watch?v=Ygq9ci0GFhA) gave great presentations about the problems of cryptographic research, so I would refer to them instead of badly paraphrasing them.
 
-## Don't overthink it
-
-## Pick your supervisor wisely
-
-## Be aware of university/lab reputation
+Recently, I started a position in an interdisciplinary lab, in which I can confront my cryptographic tools with real-world problems.
+For the first time, I think that some of my results might be used in the real-world.
+This is super motivating, but it is a story for a future post 😀
