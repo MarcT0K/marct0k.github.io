@@ -69,7 +69,7 @@ To gain and build new knowledge, you will have to spend **days and weeks thinkin
 It can also sometimes drain your energy, but it is super fun work.
 This high intellectual demand might be quite a unique property of academia.
 
-When I chat with high-school and university friends, most of them tell me their job is intellectually stupid.
+When I chat with high-school and university friends, many of them tell me their job is intellectually boring.
 They can have an MSc degree and hold socially prestigious jobs, yet they feel like they are getting dumber.
 While their job was challenging at first, it can become repetitive.
 Challenges occur, but they are more on the human or organizational level than on the intellectual level.
