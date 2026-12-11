@@ -10,7 +10,7 @@ cover:
   caption:
   relative: false
 showtoc: true
-draft: true
+draft: false
 ---
 
 Exactly one year ago (on Thursday, December 11, 2025), I officially became a doctor.
