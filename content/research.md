@@ -48,7 +48,7 @@ The goal is to study the factors that influence whether privacy solutions are ad
 
 # Publications 📝
 
-1. Tommaso Paladini, *Marc Damie*, Federico Mazzone, Andrea Continella, and Thijs van Ede, _'EditForensics: Detection and Extraction of Edits in LLMs"_, 2026 [[PDF]](/papers/paladini-editforensics-2026.pdf)
+1. T. Paladini, *M. Damie*, F. Mazzone, A. Continella, and T. van Ede, _'EditForensics: Detection and Extraction of Edits in LLMs"_, 2026 [[PDF]](/papers/paladini-editforensics-2026.pdf)
 2. **M. Damie**, _'SparseMPC: Secure Sparse Operations using Multi-Party Computation"_, 2026 [[PDF]](/papers/damie-sparsempc-2026.pdf)
 3. R. Ritz, **M. Damie**, T. van Ede and F. Marzani, _'A Robust and Privacy Preserving Crowd Monitoring Framework'_, ARES 2026 [[PDF]](/papers/ritz-ares-2026.pdf)
 4. **M. Damie**, M.B. Ertan, D. Essoussi, A. Makhanu, G. Peter, R. Wensveen, _'TOSSS: a CVE-based Software Security Benchmark for Large Language Models'_, IWSPA 2026 [[PDF]](/papers/damie-iwspa-2026.pdf)
